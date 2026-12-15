@@ -1,3 +1,9 @@
+pineapple-pictures (1.1.1-1deepin1) unstable; urgency=medium
+
+  * Bump version to 1.1.1-1deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:37:31 +0800
+
 pineapple-pictures (1.1.1-1) unstable; urgency=medium
 
   * New upstream version 1.1.1
